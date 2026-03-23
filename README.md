@@ -1,4 +1,4 @@
-# 🧠 BrainTumorSeg AI
+# 🧠 CranioScan AI
 
 AI-powered brain tumor segmentation using a hybrid CNN-Transformer architecture (**HybridDenseSwin**). This application provides a professional medical interface for analyzing MRI scans and visualizing segmentation results with high precision.
 
