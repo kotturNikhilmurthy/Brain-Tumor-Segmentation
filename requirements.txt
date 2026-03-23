@@ -1,0 +1,13 @@
+torch
+torchvision
+numpy
+albumentations
+gradio
+Pillow
+opencv-python
+timm
+huggingface_hub
+matplotlib
+scipy
+fastapi
+uvicorn

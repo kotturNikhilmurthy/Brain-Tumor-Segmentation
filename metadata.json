@@ -1,0 +1,5 @@
+{
+  "name": "CranioScan AI",
+  "description": "Advanced medical-AI platform for brain tumor segmentation and cranial analysis.",
+  "requestFramePermissions": []
+}

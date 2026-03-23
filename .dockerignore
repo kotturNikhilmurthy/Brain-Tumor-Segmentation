@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.git/
+test_outputs/
+__pycache__/
+.venv/
+.idea/
+.vscode/
+.env
+best_model.pth (if we want to pull it, wait! HF spaces will upload it, so I shouldn't ignore it. No, keep it out of ignore)
